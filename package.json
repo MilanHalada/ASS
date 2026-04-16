@@ -1,0 +1,16 @@
+{
+  "name": "ai-snapshot-saver",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension that exports LLM chats to txt/html/rtf.",
+  "scripts": {
+    "clean": "node ./scripts/clean.mjs",
+    "build": "npm run clean && node ./scripts/build.mjs",
+    "watch": "node ./scripts/build.mjs --watch"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.309",
+    "esbuild": "^0.25.9",
+    "typescript": "^5.9.2"
+  }
+}
